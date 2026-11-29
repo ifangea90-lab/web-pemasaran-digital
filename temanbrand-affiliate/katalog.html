@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Jelajahi katalog produk brand mitra TemanBrand dan filter berdasarkan kategori." />
+  <title>Katalog Produk | TemanBrand</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Teman<span>Brand</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">&#9776;</button>
+      <nav class="nav-links" id="navLinks" aria-label="Navigasi utama">
+        <a href="index.html">Beranda</a><a href="alur.html">Alur Distribusi</a><a href="katalog.html" aria-current="page">Katalog Produk</a><a href="kalkulator.html">Simulasi Komisi</a><a href="daftar.html" class="btn-nav">Gabung Mitra</a><button type="button" class="logout-btn" data-logout>Logout</button>
+      </nav>
+    </div>
+  </header>
+  <main class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge">Kampanye Afiliasi</span>
+        <h1>Katalog Produk Siap Promosi</h1>
+        <p>Pilih produk brand mitra yang sedang membuka program distribusi afiliasi.</p>
+      </div>
+      <div class="demo-notice catalog-notice" role="note">
+        <strong>Katalog contoh</strong>
+        <span>Produk, harga, dan komisi di halaman ini adalah data demo. Tombol minat belum membuat tautan afiliasi atau pesanan sungguhan.</span>
+      </div>
+      <div class="filter-bar" aria-label="Filter kategori produk">
+        <button type="button" class="filter-btn active" data-filter="semua" aria-pressed="true">Semua Kategori</button>
+        <button type="button" class="filter-btn" data-filter="kuliner" aria-pressed="false">Kuliner &amp; Kopi</button>
+        <button type="button" class="filter-btn" data-filter="fashion" aria-pressed="false">Fashion &amp; Gaya</button>
+        <button type="button" class="filter-btn" data-filter="perawatan" aria-pressed="false">Perawatan Diri</button>
+        <button type="button" class="filter-btn" data-filter="gadget" aria-pressed="false">Aksesoris Gadget</button>
+      </div>
+      <div class="catalog-tools">
+        <label class="catalog-search">Cari produk atau brand
+          <input type="search" id="catalogSearch" placeholder="Contoh: kopi, tas, Botanika" />
+        </label>
+        <label class="catalog-sort">Urutkan
+          <select id="catalogSort">
+            <option value="featured">Rekomendasi</option>
+            <option value="commission-desc">Komisi tertinggi</option>
+            <option value="price-asc">Harga terendah</option>
+            <option value="price-desc">Harga tertinggi</option>
+          </select>
+        </label>
+      </div>
+      <p class="catalog-count" id="catalogCount" role="status" aria-live="polite"></p>
+      <div class="catalog-grid" id="catalogGrid">
+        <article class="product-card" data-category="kuliner" data-price="65000" data-commission="18" data-product="kopi-gayo">
+          <span class="cat-badge">Kuliner &amp; Kopi</span><h2>Kopi Arabika Gayo Drip Bag (Box 10 Sachet)</h2>
+          <p class="brand-name">Brand: Kopi Nusantara Roastery</p><p class="product-description">Kopi arabika dalam kemasan drip bag praktis untuk diseduh di rumah atau saat bepergian.</p>
+          <div class="product-meta"><span>Harga Jual: <strong>Rp 65.000</strong></span><span class="commission-pill">Komisi 18% (Rp 11.700)</span></div>
+          <div class="product-actions"><a href="daftar.html?produk=Kopi%20Arabika%20Gayo%20Drip%20Bag" class="btn btn-outline btn-full pilih-produk-btn" data-produk="Kopi Arabika Gayo Drip Bag">Saya tertarik</a><a href="kalkulator.html?produk=kopi-gayo" class="text-link">Simulasikan komisi</a></div>
+        </article>
+        <article class="product-card" data-category="fashion" data-price="145000" data-commission="15" data-product="tas-kanvas">
+          <span class="cat-badge">Fashion &amp; Gaya</span><h2>Tas Selempang Kanvas Anti Air Harian</h2>
+          <p class="brand-name">Brand: Langkah Urban Studio</p><p class="product-description">Tas selempang ringan untuk aktivitas harian dengan material kanvas berlapis.</p>
+          <div class="product-meta"><span>Harga Jual: <strong>Rp 145.000</strong></span><span class="commission-pill">Komisi 15% (Rp 21.750)</span></div>
+          <div class="product-actions"><a href="daftar.html?produk=Tas%20Selempang%20Kanvas%20Anti%20Air" class="btn btn-outline btn-full pilih-produk-btn" data-produk="Tas Selempang Kanvas Anti Air">Saya tertarik</a><a href="kalkulator.html?produk=tas-kanvas" class="text-link">Simulasikan komisi</a></div>
+        </article>
+        <article class="product-card" data-category="perawatan" data-price="58000" data-commission="22" data-product="facial-wash">
+          <span class="cat-badge">Perawatan Diri</span><h2>Facial Wash Tea Tree &amp; Centella 100ml</h2>
+          <p class="brand-name">Brand: Botanika Lab Indonesia</p><p class="product-description">Pembersih wajah untuk rutinitas harian dengan kandungan tea tree dan centella.</p>
+          <div class="product-meta"><span>Harga Jual: <strong>Rp 58.000</strong></span><span class="commission-pill">Komisi 22% (Rp 12.760)</span></div>
+          <div class="product-actions"><a href="daftar.html?produk=Facial%20Wash%20Tea%20Tree%20%26%20Centella" class="btn btn-outline btn-full pilih-produk-btn" data-produk="Facial Wash Tea Tree & Centella">Saya tertarik</a><a href="kalkulator.html?produk=facial-wash" class="text-link">Simulasikan komisi</a></div>
+        </article>
+        <article class="product-card" data-category="gadget" data-price="120000" data-commission="15" data-product="stand-laptop">
+          <span class="cat-badge">Aksesoris Gadget</span><h2>Stand Laptop Aluminium Lipat Ergonomis</h2>
+          <p class="brand-name">Brand: MejaKerja Gear</p><p class="product-description">Penyangga laptop lipat untuk membantu mengatur posisi layar di meja kerja.</p>
+          <div class="product-meta"><span>Harga Jual: <strong>Rp 120.000</strong></span><span class="commission-pill">Komisi 15% (Rp 18.000)</span></div>
+          <div class="product-actions"><a href="daftar.html?produk=Stand%20Laptop%20Aluminium%20Lipat" class="btn btn-outline btn-full pilih-produk-btn" data-produk="Stand Laptop Aluminium Lipat">Saya tertarik</a><a href="kalkulator.html?produk=stand-laptop" class="text-link">Simulasikan komisi</a></div>
+        </article>
+        <article class="product-card" data-category="kuliner" data-price="42000" data-commission="20" data-product="sambal-cumi">
+          <span class="cat-badge">Kuliner &amp; Kopi</span><h2>Sambal Cumi Asin Kemasan Botol 200gr</h2>
+          <p class="brand-name">Brand: Dapur Pesisir</p><p class="product-description">Sambal cumi asin kemasan botol sebagai pelengkap hidangan rumahan.</p>
+          <div class="product-meta"><span>Harga Jual: <strong>Rp 42.000</strong></span><span class="commission-pill">Komisi 20% (Rp 8.400)</span></div>
+          <div class="product-actions"><a href="daftar.html?produk=Sambal%20Cumi%20Asin%20Botol" class="btn btn-outline btn-full pilih-produk-btn" data-produk="Sambal Cumi Asin Botol">Saya tertarik</a><a href="kalkulator.html?produk=sambal-cumi" class="text-link">Simulasikan komisi</a></div>
+        </article>
+        <article class="product-card" data-category="fashion" data-price="89000" data-commission="16" data-product="kaos-oversize">
+          <span class="cat-badge">Fashion &amp; Gaya</span><h2>Kaos Oversize Cotton Combed 24s Polos</h2>
+          <p class="brand-name">Brand: Sandang Dasar</p><p class="product-description">Kaos potongan oversize berbahan cotton combed untuk pemakaian kasual.</p>
+          <div class="product-meta"><span>Harga Jual: <strong>Rp 89.000</strong></span><span class="commission-pill">Komisi 16% (Rp 14.240)</span></div>
+          <div class="product-actions"><a href="daftar.html?produk=Kaos%20Oversize%20Cotton%20Combed%2024s" class="btn btn-outline btn-full pilih-produk-btn" data-produk="Kaos Oversize Cotton Combed 24s">Saya tertarik</a><a href="kalkulator.html?produk=kaos-oversize" class="text-link">Simulasikan komisi</a></div>
+        </article>
+      </div>
+      <p id="catalogEmpty" class="empty-state" hidden>Tidak ada produk yang cocok dengan pencarian atau filter ini. Coba ubah kata kunci dan kategori.</p>
+    </div>
+  </main>
+  <footer class="footer"><div class="container footer-content"><p>&copy; 2026 TemanBrand Indonesia. Digital Affiliate &amp; Distribution Network.</p><p class="footer-note">Mode demo: akun, katalog, dan formulir belum terhubung ke layanan backend.</p></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>

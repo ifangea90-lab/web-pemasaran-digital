@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Daftar menjadi kreator affiliator atau brand mitra TemanBrand." />
+  <title>Gabung Mitra | TemanBrand</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Teman<span>Brand</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">&#9776;</button>
+      <nav class="nav-links" id="navLinks" aria-label="Navigasi utama">
+        <a href="index.html">Beranda</a><a href="alur.html">Alur Distribusi</a><a href="katalog.html">Katalog Produk</a><a href="kalkulator.html">Simulasi Komisi</a><a href="daftar.html" class="btn-nav" aria-current="page">Gabung Mitra</a><button type="button" class="logout-btn" data-logout>Logout</button>
+      </nav>
+    </div>
+  </header>
+  <main class="section">
+    <div class="container contact-grid">
+      <div>
+        <span class="badge">Kemitraan TemanBrand</span>
+        <h1>Bergabung dalam Jaringan Distribusi TemanBrand</h1>
+        <p>Baik Anda pemilik brand yang ingin memperluas distribusi penjualan maupun kreator konten yang ingin memonetisasi audiens, tim kurasi kami siap membantu.</p>
+        <div class="contact-details">
+          <h2>Yang perlu disiapkan</h2>
+          <ul class="check-list">
+            <li>Profil atau identitas usaha yang bisa diverifikasi.</li>
+            <li>Informasi produk atau kanal konten yang akurat.</li>
+            <li>Kesediaan mengikuti aturan kampanye dan pengungkapan afiliasi.</li>
+          </ul>
+          <h2>Kontak kemitraan</h2>
+          <p><strong>Email:</strong> <a href="mailto:mitra@temanbrand.id">mitra@temanbrand.id</a></p>
+          <p><strong>WhatsApp:</strong> <a href="https://wa.me/6281370002424">+62 813-7000-2424</a></p>
+          <p class="field-hint">Pastikan kontak contoh ini telah diverifikasi pengelola sebelum menerima pendaftaran sungguhan.</p>
+        </div>
+      </div>
+      <form class="contact-form" id="partnerForm">
+        <h2>Formulir Pendaftaran Mitra</h2>
+        <div class="demo-notice compact-notice" role="note"><strong>Formulir demo</strong><span>Data tidak dikirim ke server atau tim TemanBrand. Jangan masukkan data pribadi sensitif.</span></div>
+        <label for="peranMitra">Daftar sebagai</label>
+        <select id="peranMitra" name="peran" required><option value="Kreator / Affiliator">Kreator Konten / Affiliator</option><option value="Brand / Pemilik Produk">Brand / Pemilik Produk (Supplier)</option></select>
+        <label for="namaMitra">Nama lengkap / nama brand</label>
+        <input type="text" id="namaMitra" name="nama" autocomplete="name" placeholder="Nama Anda atau nama brand" required />
+        <label for="emailMitra">Email untuk dihubungi</label>
+        <input type="email" id="emailMitra" name="email" autocomplete="email" placeholder="nama@email.com" required />
+        <label for="teleponMitra">Nomor WhatsApp (opsional)</label>
+        <input type="tel" id="teleponMitra" name="telepon" autocomplete="tel" placeholder="+62..." />
+
+        <fieldset id="creatorFields" class="role-fields">
+          <legend>Profil kreator</legend>
+          <label for="akunSosmed">Username atau tautan media sosial</label>
+          <input type="text" id="akunSosmed" name="akunSosmed" placeholder="TikTok, Instagram, YouTube, atau lainnya" required />
+          <label for="nicheMitra">Kategori konten / niche</label>
+          <input type="text" id="nicheMitra" name="niche" placeholder="Contoh: kuliner, fashion, teknologi" required />
+          <label for="produkMinat">Kategori produk yang diminati (opsional)</label>
+          <input type="text" id="produkMinat" name="produkMinat" placeholder="Contoh: kopi, perawatan diri" />
+        </fieldset>
+
+        <fieldset id="brandFields" class="role-fields" hidden>
+          <legend>Profil brand</legend>
+          <label for="namaProdukBrand">Nama produk utama</label>
+          <input type="text" id="namaProdukBrand" name="namaProdukBrand" placeholder="Nama produk yang ingin dipasarkan" disabled />
+          <label for="kategoriProdukBrand">Kategori produk</label>
+          <select id="kategoriProdukBrand" name="kategoriProdukBrand" disabled>
+            <option value="">Pilih kategori</option><option>Kuliner &amp; Kopi</option><option>Fashion &amp; Gaya</option><option>Perawatan Diri</option><option>Aksesoris Gadget</option><option>Lainnya</option>
+          </select>
+          <label for="tautanProdukBrand">Tautan katalog / toko (opsional)</label>
+          <input type="url" id="tautanProdukBrand" name="tautanProdukBrand" placeholder="https://" disabled />
+        </fieldset>
+
+        <label for="catatanMitra">Catatan tambahan (opsional)</label>
+        <textarea id="catatanMitra" name="catatan" rows="3" placeholder="Informasi lain yang relevan untuk pengajuan Anda"></textarea>
+        <label class="consent-label"><input type="checkbox" id="consentDemo" required /> Saya paham bahwa ini formulir demo dan data tidak akan dikirim ke TemanBrand.</label>
+        <button type="submit" class="btn btn-primary btn-full">Tampilkan Pratinjau Pengajuan</button>
+        <p id="formFeedback" class="feedback-msg" role="status"></p>
+      </form>
+    </div>
+    <div class="container">
+      <section id="applicationReceipt" class="receipt-card" hidden aria-live="polite">
+        <h2>Pengajuan demo dicatat</h2>
+        <p id="receiptMessage"></p>
+        <p class="field-hint">Nomor ini hanya referensi tampilan; tidak ada pengajuan yang dikirim atau diproses.</p>
+      </section>
+    </div>
+  </main>
+  <footer class="footer"><div class="container footer-content"><p>&copy; 2026 TemanBrand Indonesia. Digital Affiliate &amp; Distribution Network.</p><p class="footer-note">Mode demo: akun, katalog, dan formulir belum terhubung ke layanan backend.</p></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>

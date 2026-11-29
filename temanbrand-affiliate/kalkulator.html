@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Simulasikan potensi komisi afiliasi produk di TemanBrand." />
+  <title>Simulasi Komisi | TemanBrand</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Teman<span>Brand</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">&#9776;</button>
+      <nav class="nav-links" id="navLinks" aria-label="Navigasi utama">
+        <a href="index.html">Beranda</a><a href="alur.html">Alur Distribusi</a><a href="katalog.html">Katalog Produk</a><a href="kalkulator.html" aria-current="page">Simulasi Komisi</a><a href="daftar.html" class="btn-nav">Gabung Mitra</a><button type="button" class="logout-btn" data-logout>Logout</button>
+      </nav>
+    </div>
+  </header>
+  <main class="section bg-light">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge">Perkiraan Penghasilan</span>
+        <h1>Simulasi Komisi Affiliator</h1>
+        <p>Hitung potensi pendapatan dari mendistribusikan produk melalui konten media sosial.</p>
+      </div>
+      <div class="demo-notice catalog-notice" role="note">
+        <strong>Hasil simulasi, bukan janji penghasilan.</strong>
+        <span>Perhitungan memakai harga dan jumlah penjualan yang Anda masukkan; transaksi batal, retur, pajak, dan biaya lain belum diperhitungkan.</span>
+      </div>
+      <div class="calculator-box">
+        <div class="calc-inputs">
+          <label for="produkPilihan">Pilih produk katalog (opsional):</label>
+          <select id="produkPilihan">
+            <option value="custom">Produk lain / isi manual</option>
+            <option value="kopi-gayo" data-price="65000" data-commission="18">Kopi Arabika Gayo Drip Bag</option>
+            <option value="tas-kanvas" data-price="145000" data-commission="15">Tas Selempang Kanvas</option>
+            <option value="facial-wash" data-price="58000" data-commission="22">Facial Wash Tea Tree &amp; Centella</option>
+            <option value="stand-laptop" data-price="120000" data-commission="15">Stand Laptop Aluminium</option>
+            <option value="sambal-cumi" data-price="42000" data-commission="20">Sambal Cumi Asin</option>
+            <option value="kaos-oversize" data-price="89000" data-commission="16">Kaos Oversize Cotton Combed</option>
+          </select>
+          <label for="hargaProduk">Harga Produk (Rp):</label>
+          <input type="number" id="hargaProduk" value="100000" min="10000" step="1" />
+          <label for="persenKomisi">Persentase Komisi (%):</label>
+          <input type="number" id="persenKomisi" value="15" min="1" max="50" step="1" />
+          <label for="jumlahTerjual">Target Produk Terjual (Unit / Bulan):</label>
+          <input type="number" id="jumlahTerjual" value="50" min="1" step="1" />
+          <p class="field-hint">Nilai harga dan komisi bisa disesuaikan setelah memilih produk.</p>
+          <button type="button" id="hitungKomisiBtn" class="btn btn-primary">Hitung Estimasi Komisi</button>
+          <p id="calcFeedback" class="feedback-msg" role="alert"></p>
+        </div>
+        <div class="calc-results" aria-live="polite">
+          <h2>Estimasi Pendapatan Anda</h2>
+          <div class="result-row"><span>Komisi per 1 Produk Terjual:</span><strong id="komisiSatuan">Rp 15.000</strong></div>
+          <div class="result-row"><span>Omzet per Bulan:</span><strong id="totalOmzet">Rp 5.000.000</strong></div>
+          <div class="result-row highlight-row"><span>Komisi Kotor per Bulan:</span><strong id="totalKomisi">Rp 750.000</strong></div>
+          <div class="result-row"><span>Proyeksi Komisi 3 Bulan:</span><strong id="komisiTigaBulan">Rp 2.250.000</strong></div>
+          <small>Asumsi target penjualan tercapai setiap bulan dengan harga dan komisi tetap. Nilai ini bukan pendapatan terjamin.</small>
+        </div>
+      </div>
+      <section class="section-block">
+        <div class="section-header">
+          <h2>Cara membaca simulasi</h2>
+        </div>
+        <div class="steps-grid">
+          <article class="step-card"><div class="step-number">A</div><h3>Komisi per produk</h3><p>Harga jual dikalikan persentase komisi kampanye.</p></article>
+          <article class="step-card"><div class="step-number">B</div><h3>Komisi bulanan</h3><p>Komisi per produk dikalikan jumlah penjualan yang ditargetkan.</p></article>
+          <article class="step-card"><div class="step-number">C</div><h3>Proyeksi tiga bulan</h3><p>Komisi bulanan dikalikan tiga dengan asumsi kinerja sama setiap bulan.</p></article>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="footer"><div class="container footer-content"><p>&copy; 2026 TemanBrand Indonesia. Digital Affiliate &amp; Distribution Network.</p><p class="footer-note">Mode demo: akun, katalog, dan formulir belum terhubung ke layanan backend.</p></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>

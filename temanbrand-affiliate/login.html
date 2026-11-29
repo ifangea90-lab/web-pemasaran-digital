@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Masuk atau buat akun demo TemanBrand." />
+  <title>Login atau Daftar | TemanBrand</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="login-page">
+  <main class="login-card">
+    <a href="login.html" class="logo">Teman<span>Brand</span></a>
+    <span class="badge">Distributor Digital &amp; Affiliate Marketing</span>
+    <div class="demo-notice" role="note">
+      <strong>Mode demo — bukan autentikasi sungguhan.</strong>
+      <span>Akun disimpan hanya di browser ini. Google tidak benar-benar dihubungkan dan kode OTP tidak dikirim lewat Gmail.</span>
+    </div>
+
+    <section id="authChoice">
+      <h1>Selamat datang</h1>
+      <p class="login-intro">Masuk dengan akun yang sudah ada atau buat akun baru untuk melanjutkan.</p>
+      <div class="auth-choice-actions">
+        <button type="button" class="btn btn-primary btn-full" data-auth-view="login">Login akun</button>
+        <button type="button" class="btn btn-outline btn-full" data-auth-view="register">Daftar akun</button>
+      </div>
+    </section>
+
+    <section id="loginView" hidden>
+      <button type="button" class="text-button" data-auth-view="choice">&larr; Kembali</button>
+      <h1>Login akun</h1>
+      <p class="login-intro">Masukkan username atau Gmail dan kata sandi akun demo Anda.</p>
+      <form id="loginForm">
+        <label for="loginUsername">Username atau Gmail</label>
+        <input type="text" id="loginUsername" autocomplete="username" required />
+        <label for="loginPassword">Kata sandi</label>
+        <input type="password" id="loginPassword" autocomplete="current-password" required />
+        <button type="submit" class="btn btn-primary btn-full">Masuk ke Beranda</button>
+        <p id="loginFeedback" class="feedback-msg" role="alert"></p>
+      </form>
+    </section>
+
+    <section id="registerView" hidden>
+      <button type="button" class="text-button" data-auth-view="choice">&larr; Kembali</button>
+      <h1>Daftar akun</h1>
+      <p class="login-intro">Pilih Google untuk memulai pendaftaran demo.</p>
+      <button type="button" id="googleSignupBtn" class="btn google-btn btn-full">
+        <span class="google-mark" aria-hidden="true">G</span>
+        Daftar menggunakan Google (simulasi)
+      </button>
+      <p id="signupFeedback" class="feedback-msg" role="alert"></p>
+      <form id="signupForm" hidden>
+        <p class="demo-notice compact-notice">Simulasi ini tidak terhubung ke Google. Masukkan alamat Gmail tujuan untuk melihat alur demo OTP.</p>
+        <label for="signupEmail">Alamat Gmail</label>
+        <input type="email" id="signupEmail" autocomplete="email" placeholder="nama@gmail.com" required />
+        <label for="signupUsername">Buat username</label>
+        <input type="text" id="signupUsername" autocomplete="username" minlength="3" required />
+        <label for="signupPassword">Buat kata sandi (minimal 8 karakter)</label>
+        <input type="password" id="signupPassword" autocomplete="new-password" minlength="8" required />
+        <label for="signupPasswordConfirm">Ulangi kata sandi</label>
+        <input type="password" id="signupPasswordConfirm" autocomplete="new-password" minlength="8" required />
+        <button type="submit" class="btn btn-primary btn-full">Buat akun</button>
+      </form>
+    </section>
+  </main>
+
+  <div class="modal-backdrop" id="otpModal" hidden>
+    <section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="otpTitle">
+      <h2 id="otpTitle">Verifikasi kode demo</h2>
+      <p id="otpDestination"></p>
+      <div class="demo-notice" role="note">
+        <strong>OTP simulasi — tidak dikirim ke Gmail.</strong>
+        <span>Kode untuk pengujian: <b id="otpDemoCode"></b></span>
+      </div>
+      <form id="otpForm">
+        <label for="otpInput">Masukkan kode OTP</label>
+        <input type="text" id="otpInput" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="one-time-code" required />
+        <button type="submit" class="btn btn-primary btn-full">Verifikasi dan masuk</button>
+        <p id="otpFeedback" class="feedback-msg" role="alert"></p>
+      </form>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

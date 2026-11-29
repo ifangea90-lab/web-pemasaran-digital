@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="TemanBrand menghubungkan brand lokal dengan kreator melalui distribusi digital dan pemasaran afiliasi." />
+  <title>Beranda | TemanBrand</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Teman<span>Brand</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">&#9776;</button>
+      <nav class="nav-links" id="navLinks" aria-label="Navigasi utama">
+        <a href="index.html" aria-current="page">Beranda</a>
+        <a href="alur.html">Alur Distribusi</a>
+        <a href="katalog.html">Katalog Produk</a>
+        <a href="kalkulator.html">Simulasi Komisi</a>
+        <a href="daftar.html" class="btn-nav">Gabung Mitra</a>
+        <button type="button" class="logout-btn" data-logout>Logout</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <span class="badge">Digital Marketing &amp; Affiliate Distribution Hub</span>
+          <h1>Jembatan Distribusi Produk Brand Lokal ke Ribuan Kreator Konten</h1>
+          <p>Kami menghubungkan pemilik produk terkurasi dengan jaringan kreator dan affiliator untuk memperluas jangkauan pasar melalui pemasaran digital berbasis kinerja.</p>
+          <div class="hero-buttons">
+            <a href="daftar.html?peran=brand" class="btn btn-primary">Titip Produk (Brand)</a>
+            <a href="katalog.html" class="btn btn-outline">Lihat Katalog Affiliator</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>4</strong><span>Kategori Produk</span></div>
+            <div><strong>6</strong><span>Contoh Produk</span></div>
+            <div><strong>15%–22%</strong><span>Rentang Komisi Katalog</span></div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h3>Ekosistem Distribusi Kami</h3>
+          <p class="card-sub">Model pemasaran digital berbasis kinerja (performance-based)</p>
+          <div class="eco-step">
+            <span class="eco-tag">Hulu</span>
+            <div><strong>Brand &amp; Produsen Lokal</strong><p>Menyediakan produk siap jual beserta alokasi komisi.</p></div>
+          </div>
+          <div class="eco-step active-hub">
+            <span class="eco-tag">Tengah (Kami)</span>
+            <div><strong>TemanBrand Distributor Hub</strong><p>Kurasi katalog, manajemen tautan afiliasi, dan distribusi komisi.</p></div>
+          </div>
+          <div class="eco-step">
+            <span class="eco-tag">Hilir</span>
+            <div><strong>Kreator &amp; Affiliator</strong><p>Membuat konten ulasan dan menjangkau audiens di media sosial.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge">Satu Ekosistem, Dua Peluang</span>
+          <h2>Dirancang untuk brand dan kreator</h2>
+          <p>TemanBrand mempertemukan produk lokal dengan kreator melalui katalog kampanye dan skema komisi yang disepakati bersama.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-kicker">Untuk Brand</span>
+            <h3>Perluas distribusi produk</h3>
+            <ul>
+              <li>Perkenalkan produk melalui katalog mitra.</li>
+              <li>Tentukan harga dan komisi kampanye secara transparan.</li>
+              <li>Siapkan brief produk, aturan konten, dan syarat kerja sama.</li>
+            </ul>
+            <a href="daftar.html?peran=brand" class="text-link">Ajukan produk &rarr;</a>
+          </article>
+          <article class="feature-card">
+            <span class="feature-kicker">Untuk Kreator</span>
+            <h3>Monetisasi konten dan audiens</h3>
+            <ul>
+              <li>Temukan produk berdasarkan kategori yang relevan.</li>
+              <li>Gunakan simulasi untuk memperkirakan komisi kotor.</li>
+              <li>Pelajari alur pendaftaran dan nyatakan minat melalui formulir demo.</li>
+            </ul>
+            <a href="katalog.html" class="text-link">Jelajahi katalog &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-light">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge">Mulai dari Sini</span>
+          <h2>Jelajahi fitur TemanBrand</h2>
+          <p>Setiap menu memiliki halaman tersendiri untuk membantu Anda memahami proses kemitraan.</p>
+        </div>
+        <div class="menu-card-grid">
+          <a class="menu-card" href="alur.html"><span>01</span><strong>Alur Distribusi</strong><small>Pahami proses kolaborasi dari kurasi sampai komisi.</small></a>
+          <a class="menu-card" href="katalog.html"><span>02</span><strong>Katalog Produk</strong><small>Cari dan bandingkan produk dari kategori mitra.</small></a>
+          <a class="menu-card" href="kalkulator.html"><span>03</span><strong>Simulasi Komisi</strong><small>Hitung estimasi berdasarkan harga dan target penjualan.</small></a>
+          <a class="menu-card" href="daftar.html"><span>04</span><strong>Gabung Mitra</strong><small>Kirim minat sebagai kreator atau pemilik brand.</small></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal-backdrop" id="rememberModal" hidden>
+    <section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="rememberTitle">
+      <h2 id="rememberTitle">Simpan info login?</h2>
+      <p id="rememberMessage">Simpan username di perangkat ini agar lebih mudah login berikutnya. Kata sandi tidak disimpan.</p>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-primary" data-remember="save">Simpan</button>
+        <button type="button" class="btn btn-outline" data-remember="dismiss">Jangan disimpan</button>
+      </div>
+    </section>
+  </div>
+
+  <footer class="footer"><div class="container footer-content"><p>&copy; 2026 TemanBrand Indonesia. Digital Affiliate &amp; Distribution Network.</p><p class="footer-note">Mode demo: akun, katalog, dan formulir belum terhubung ke layanan backend.</p></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
